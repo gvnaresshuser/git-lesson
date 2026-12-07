@@ -13,6 +13,7 @@ console.log(student);
 
 function displayHomePage() {
   console.log("Welcome to the Home Page!");
+  console.log("Welcome to Git Training - FEATURE BRANCH");
 }
 
 displayHomePage();
