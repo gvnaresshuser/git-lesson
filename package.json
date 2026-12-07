@@ -1,0 +1,11 @@
+{
+  "name": "git-lesson",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Git and GitHub practical project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "GV Naressh",
+  "license": "ISC"
+}

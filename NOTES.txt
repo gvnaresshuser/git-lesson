@@ -1,0 +1,47 @@
+Microsoft Windows [Version 10.0.26300.10075]
+(c) Microsoft Corporation. All rights reserved.
+
+E:\Advaitecs>mkdir git-lesson
+
+E:\Advaitecs>cd git-lesson
+
+E:\Advaitecs\git-lesson>code .
+
+E:\Advaitecs\git-lesson>npm start
+
+> git-lesson@1.0.0 start
+> node app.js
+
+Welcome to Git and GitHub Training!
+Student Details:
+{
+  name: 'GV Naressh',
+  course: 'React Full Stack Development',
+  duration: '8 Weeks'
+}
+
+E:\Advaitecs\git-lesson>
+
+
+E:\Advaitecs\git-lesson>git init
+Initialized empty Git repository in E:/Advaitecs/git-lesson/.git/
+
+E:\Advaitecs\git-lesson>
+
+
+E:\Advaitecs\git-lesson>git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        NOTES.txt
+        app.js
+        package.json
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+E:\Advaitecs\git-lesson>
+
