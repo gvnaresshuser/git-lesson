@@ -10,3 +10,9 @@ const student = {
 
 console.log("Student Details:");
 console.log(student);
+
+function displayHomePage() {
+  console.log("Welcome to the Home Page!");
+}
+
+displayHomePage();
